@@ -1,0 +1,5 @@
+pysh
+pysh-static
+pysh_py.h
+pyshlib_py.h
+__pycache__/
